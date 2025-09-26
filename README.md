@@ -11,7 +11,7 @@
   <li>Név:<strong>Katona Bence</strong></li>
   <ul>
     <li>
-      Neptun kód:<strong>#NEPTUNKÓD</strong>
+      Neptun kód:<strong>A9KC3U</strong>
     </li>
   </ul>
 </ul>
